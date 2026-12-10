@@ -72,11 +72,11 @@
       "diff_pair_dimensions": [],
       "drc_exclusions": [
         [
-          "unconnected_items|99370000|137050000|F.Cu|4|0040fa65-487d-401a-aa6f-8f38b04cf358|ff9f4cd7-f800-4939-9574-36b304d4f1bb",
+          "unconnected_items|100910001|141040001|F.Cu|4|ef1180c4-f547-47bb-aa02-0bbc72310e5f|fd77836a-0020-4c12-af72-1cdb9c68af59",
           ""
         ],
         [
-          "unconnected_items|99370000|138950000|F.Cu|4|f8f6c38c-7ca7-4087-8120-9cb98f7e8e35|8ccfa5bc-e6f8-4e08-812d-4d894009c937",
+          "unconnected_items|100910001|142940001|F.Cu|4|fce811ac-916c-484e-a973-8968cf2eb7c4|8baffcfb-6bf6-47e0-a364-d50cabf48fc0",
           ""
         ]
       ],
@@ -535,7 +535,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "hackapad-v1.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
